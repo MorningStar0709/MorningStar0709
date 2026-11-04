@@ -17,11 +17,11 @@ System architect working at the intersection of control theory, networking, and 
 # Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- **Ubuntu 26.04 迁移全记录** — Oct 28, 2026 https://www.iiisle.com/archives/HZGQAVJX
+- **Sci-Align 评测复核：裁判漂移与 4B/9B 排序翻转** — Nov 4, 2026 https://www.iiisle.com/archives/NFcdtwhb
+- **自建知识库漏发 16 篇文档之后：发布、索引与推送审查** — Nov 4, 2026 https://www.iiisle.com/archives/hlpaH1l0
+- **笔记本 Ubuntu 26.04 迁移全记录** — Oct 28, 2026 https://www.iiisle.com/archives/HZGQAVJX
 - **配置OSPF针对Type-3 LSA进行过滤实验组网** — Oct 28, 2026 https://www.iiisle.com/archives/qPK8vQgk
-- **Go环境安装** — Sep 8, 2026 https://www.iiisle.com/archives/uRs3KRuN
-- **PVE系统安装指南** — Aug 23, 2026 https://www.iiisle.com/archives/Vy4VWQvf
-- **Rust基础层安装** — Jun 1, 2026 https://www.iiisle.com/archives/hkdTVoy9<!-- BLOG-POST-LIST:END -->
+- **Go环境安装** — Sep 8, 2026 https://www.iiisle.com/archives/uRs3KRuN<!-- BLOG-POST-LIST:END -->
 
 # Tech Stack
 
